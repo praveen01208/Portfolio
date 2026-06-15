@@ -1,0 +1,41 @@
+import type { Metadata } from "next";
+
+export const siteConfig: Metadata = {
+  title: "Praveen Patil | Space Portfolio",
+  description: "Welcome to my full stack Space Portfolio.",
+  keywords: [
+    "reactjs",
+    "nextjs",
+    "vercel",
+    "react",
+    "space-portfolio",
+    "portfolio",
+    "react-icons",
+    "cn",
+    "clsx",
+    "3d-portfolio",
+    "3d-website",
+    "framer-motion",
+    "motion",
+    "animation",
+    "tailwindcss",
+    "tailwindcss-animate",
+    "ui/ux",
+    "js",
+    "javascript",
+    "typescript",
+    "html",
+    "css",
+    "mern",
+    "mongodb",
+    "express",
+    "nodejs",
+    "python",
+    "aws",
+    "devops"
+  ] as Array<string>,
+  authors: {
+    name: "Praveen Patil",
+    url: "https://github.com",
+  },
+} as const;
